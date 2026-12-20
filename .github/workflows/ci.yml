@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  checks:
+    uses: shanzhu-lab/.github/.github/workflows/checks.yml@2fc3fbbf5ab2ee4fe3cf5013e9d69977e11ee5c6
+    with:
+      dataset: true

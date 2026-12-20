@@ -1,0 +1,16 @@
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Adrian Hill"
+SPDX-License-Identifier = "MIT OR Apache-2.0"
+
+[[annotations]]
+path = "source/**"
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "1997, 1998 Paul Andrew Denisowski",
+  "MDBG and the contributors of CC-CEDICT",
+]
+SPDX-License-Identifier = "CC-BY-SA-4.0"
